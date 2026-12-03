@@ -1,10 +1,3 @@
--- SIPRET-CEET | ADSO IV | Archivo principal
--- Abre y ejecuta este archivo una sola vez en una instancia de práctica de MySQL 8.4.
--- No ejecutes encima de una base existente llamada bd_prestamo_equipos.
--- Si ejecutas este archivo, no ejecutes también los anexos.
--- Para estudiar, lee las secciones 1 a 3. La sección 5 agrega las reglas automáticas.
--- MySQL muestra claves generadas para las cuentas de laboratorio. No las compartas.
-
 -- 1. CREAR LA BASE Y LAS TABLAS
 CREATE DATABASE bd_prestamo_equipos CHARACTER SET utf8mb4;
 USE bd_prestamo_equipos;
@@ -327,11 +320,6 @@ LEFT JOIN devoluciones v ON d.id_detalle=v.id_detalle
 WHERE p.estado='Activo' AND v.id_devolucion IS NULL
 GROUP BY d.id_equipo HAVING COUNT(*)>1;
 -- Los siguientes ejemplos generan error intencional. Quitar -- y ejecutar uno a la vez.
--- DELETE FROM equipos WHERE id_equipo=1; -- FK: tiene historial.
--- INSERT INTO categorias_equipo (nombre) VALUES ('Portátil'); -- UNIQUE: ya existe.
--- UPDATE prestamos SET fecha_estimada=fecha_prestamo WHERE id_prestamo=8; -- CHECK: fecha inválida.
--- Las tres primeras comprobaciones requieren que almacén respete el resultado.
-
 -- 5. AUTOMATIZAR SOLICITUDES, ENTREGAS Y DEVOLUCIONES
 DELIMITER $$
 
