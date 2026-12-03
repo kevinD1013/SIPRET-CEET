@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="960" viewBox="0 0 1440 960" font-family="Manrope, Arial, sans-serif"><title>Devolución y verificación</title>
+<rect x="0" y="0" width="1440" height="960" rx="0" fill="#F5F7F4" stroke="none"/>
+<rect x="0" y="0" width="228" height="960" rx="0" fill="#FBFCFA" stroke="none"/>
+<rect x="227" y="0" width="1" height="960" rx="0" fill="#DCE5DD" stroke="none"/>
+<rect x="22" y="22" width="39" height="39" rx="9" fill="#15392D" stroke="none"/>
+<g transform="translate(30 30) scale(0.9583333333333334)"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5ZM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5" fill="none" stroke="#BAEB83" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="71" y="39" font-size="17" font-weight="800" fill="#192921" text-anchor="start">SIPRET–CEET</text>
+<text x="71" y="56" font-size="12" font-weight="600" fill="#53655B" text-anchor="start">Préstamo de equipos</text>
+<text x="24" y="113" font-size="11" font-weight="800" fill="#53655B" text-anchor="start">OPERACIÓN</text>
+<g transform="translate(25 137) scale(0.75)"><path d="M8 4H5v17h14V4h-3M8 3h8v4H8zM8 12h8m-8 4h8" fill="none" stroke="#53655B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="54" y="152" font-size="14" font-weight="650" fill="#53655B" text-anchor="start">Solicitudes y entregas</text>
+<rect x="14" y="172" width="199" height="39" rx="7" fill="#E8F2E7" stroke="none"/>
+<g transform="translate(25 182) scale(0.75)"><path d="M4 11h11a5 5 0 0 1 0 10H9m-2-6-4-4 4-4" fill="none" stroke="#24664A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="54" y="197" font-size="14" font-weight="750" fill="#24664A" text-anchor="start">Devoluciones</text>
+<g transform="translate(25 227) scale(0.75)"><path d="M17.6 10.3a7.3 7.3 0 1 1-14.6 0 7.3 7.3 0 0 1 14.6 0ZM16 16l5 5" fill="none" stroke="#53655B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="54" y="242" font-size="14" font-weight="650" fill="#53655B" text-anchor="start">Disponibilidad</text>
+<g transform="translate(25 272) scale(0.75)"><path d="M14.4 6.4 18 2.8a6 6 0 0 1-7.5 8.8l-6.2 7.5a2 2 0 0 1-2.9-2.8L9 10a6 6 0 0 1 8.8-7.5" fill="none" stroke="#53655B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="54" y="287" font-size="14" font-weight="650" fill="#53655B" text-anchor="start">Novedades</text>
+<rect x="17" y="858" width="194" height="1" rx="0" fill="#DCE5DD" stroke="none"/>
+<circle cx="37" cy="886" r="16" fill="#E8F2E7"/>
+<text x="37" y="890" font-size="11" font-weight="800" fill="#24664A" text-anchor="middle">CR</text>
+<text x="62" y="885" font-size="13" font-weight="800" fill="#192921" text-anchor="start">Carlos Rojas</text>
+<text x="62" y="903" font-size="11" font-weight="600" fill="#53655B" text-anchor="start">Responsable de almacén</text>
+<g transform="translate(26 926) scale(0.6666666666666666)"><path d="M10 4H4v16h6m-1-8h12m-4-4 4 4-4 4" fill="none" stroke="#53655B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="51" y="939" font-size="13" font-weight="700" fill="#53655B" text-anchor="start">Salir de la vista</text>
+<rect x="228" y="0" width="1212" height="72" rx="0" fill="#FFFFFF" stroke="none"/>
+<rect x="228" y="71" width="1212" height="1" rx="0" fill="#DCE5DD" stroke="none"/>
+<text x="265" y="42" font-size="14" font-weight="700" fill="#53655B" text-anchor="start">SIPRET–CEET  /  Devoluciones</text>
+<g transform="translate(1220 19) scale(0.44)"><path d="M 37.729312,0.76709211 A 7.9671225,7.9671225 0 0 0 29.773371,8.741545 7.9671225,7.9671225 0 0 0 37.744605,16.701107 7.9671225,7.9671225 0 0 0 45.707788,8.733898 V 8.718608 A 7.9671225,7.9671225 0 0 0 37.729312,0.76709211 Z M 11.446982,19.169553 c -1.400062,0.0084 -2.8234862,0.08599 -4.1584857,0.42261 -0.8795905,0.222694 -1.7315449,0.589234 -2.2841086,1.159562 -0.6939573,0.71469 -0.7830516,1.683375 -0.4447463,2.510708 0.3027378,0.728932 1.116412,1.275934 2.0228936,1.588612 1.9500175,0.668079 4.117455,0.809612 6.168096,1.230399 0.378207,0.09257 0.796556,0.194498 1.030766,0.452796 0.242885,0.306852 0.09871,0.729986 -0.299446,0.922901 -0.666204,0.338572 -1.517067,0.341289 -2.29256,0.329636 -0.708709,-0.02913 -1.4860247,-0.08878 -2.0498634,-0.44354 -0.4146382,-0.255061 -0.487253,-0.689278 -0.3944343,-1.062161 l -4.5714374,4.13e-4 c -0.012144,0.695917 0.1230528,1.422157 0.6331108,2.019674 0.4259168,0.510124 1.1138561,0.869443 1.8546552,1.08631 1.1823274,0.347635 2.4633397,0.45247 3.7246061,0.484191 1.711468,0.02913 3.456086,-0.02172 5.099895,-0.410133 0.979349,-0.238231 1.942311,-0.624278 2.569473,-1.250927 1.113798,-1.117998 0.851643,-2.888599 -0.629086,-3.758011 -0.737329,-0.429203 -1.620362,-0.695805 -2.52077,-0.867357 -1.316781,-0.273188 -2.657724,-0.472977 -3.991855,-0.693081 -0.468421,-0.09127 -0.9637641,-0.17183 -1.3575867,-0.393229 -0.4120347,-0.221399 -0.4451988,-0.742521 -0.025355,-0.970393 0.5430207,-0.306203 1.2665147,-0.304035 1.9162377,-0.304681 0.68528,0.01165 1.430476,0.05483 1.994315,0.375921 0.31575,0.17673 0.442485,0.473443 0.445955,0.758283 l 4.344837,-0.01004 c -0.01734,-0.550925 -0.118731,-1.123123 -0.521227,-1.598289 -0.466686,-0.585218 -1.287477,-0.954052 -2.13237,-1.169625 -1.325457,-0.335334 -2.741002,-0.404061 -4.131515,-0.410535 z m 9.425817,0.328831 -0.0019,10.38132 12.670256,4.12e-4 -0.0011,-2.263178 H 25.518157 V 25.60169 h 7.154592 v -2.212465 h -7.154592 l -0.0016,-1.652607 7.734167,-0.002 -0.0044,-2.236213 z m 20.874932,0.0036 c 0,0 -3.91491,0.0012 -5.871868,0.0012 l -8.25e-4,10.382125 4.448274,4.12e-4 -0.0028,-6.986351 6.093235,6.980716 6.104905,0.0056 -0.0016,-10.382527 -4.451897,7.97e-4 0.0052,6.936443 z m 18.702713,0.01731 c 0,0 -4.795135,6.925757 -7.204899,10.383332 l 4.669239,4.12e-4 1.120118,-1.873169 h 7.21456 l 1.045256,1.873974 5.186434,-7.96e-4 -6.872848,-10.382125 z m 2.333214,2.478105 2.214074,3.76083 -4.576669,0.0065 z m -62.26819489,10.81881 0.0402459,5.651707 21.11883799,-0.07527 c 1.07706,0.231841 1.7024,0.932964 1.482355,2.526807 l -12.989427,22.73807 4.231335,3.955631 20.118662,-34.796918 z m 40.29930289,0.0483 19.784196,34.649208 4.372205,-3.930275 -13.14036,-22.678472 c -0.22011,-1.598763 0.405444,-2.307963 1.482759,-2.540491 l 21.123264,0.07527 -0.0056,-5.557928 z m -3.337814,5.733814 -18.552992,31.845491 4.928038,2.401635 12.380065,-20.924035 c 0.426522,-0.348923 0.858497,-0.534847 1.290772,-0.552212 0.455325,-0.01744 0.916655,0.151004 1.377709,0.511558 l 12.351487,20.988033 5.083398,-2.65158 z" transform="" fill="#39A900"/></g>
+<rect x="1265" y="22" width="1" height="28" rx="0" fill="#DCE5DD" stroke="none"/>
+<text x="1275" y="33" font-size="13" font-weight="800" fill="#15392D" text-anchor="start">SENA · CEET</text>
+<text x="1275" y="49" font-size="11" font-weight="600" fill="#53655B" text-anchor="start">Regional Distrito Capital</text>
+<g transform="translate(266 96) scale(0.7083333333333334)"><path d="M20 12H4m6 6-6-6 6-6" fill="none" stroke="#24664A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="292" y="110" font-size="13" font-weight="750" fill="#24664A" text-anchor="start">Volver a almacén</text>
+<text x="265" y="160" font-size="40" font-weight="800" fill="#192921" text-anchor="start">Registrar devolución</text>
+<text x="265" y="192" font-size="16" font-weight="550" fill="#53655B" text-anchor="start">Recibe los equipos y verifica su estado físico antes de cerrar el préstamo.</text>
+<rect x="265" y="220" width="755" height="675" rx="11" fill="#FFFFFF" stroke="#DCE5DD"/>
+<text x="288" y="258" font-size="18" font-weight="800" fill="#192921" text-anchor="start">Identificación del préstamo</text>
+<text x="288" y="288" font-size="14" font-weight="750" fill="#192921" text-anchor="start">Préstamo</text>
+<rect x="288" y="298" width="341" height="43" rx="7" fill="#FFFFFF" stroke="#D5DFD5"/>
+<g transform="translate(598 310) scale(0.75)"><path d="m6 9 6 6 6-6" fill="none" stroke="#53655B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="300" y="324" font-size="14" font-weight="550" fill="#192921" text-anchor="start">#0008 · Ana Pérez</text>
+<text x="650" y="288" font-size="14" font-weight="750" fill="#192921" text-anchor="start">Devolución estimada</text>
+<rect x="650" y="298" width="346" height="43" rx="7" fill="#F6F8F5" stroke="#D5DFD5"/>
+<text x="662" y="324" font-size="14" font-weight="550" fill="#53655B" text-anchor="start">02 dic 2026 · 13:00</text>
+<text x="288" y="365" font-size="14" font-weight="750" fill="#192921" text-anchor="start">Solicitante</text>
+<rect x="288" y="375" width="341" height="43" rx="7" fill="#F6F8F5" stroke="#D5DFD5"/>
+<text x="300" y="401" font-size="14" font-weight="550" fill="#53655B" text-anchor="start">Ana Pérez · Aprendiz</text>
+<text x="650" y="365" font-size="14" font-weight="750" fill="#192921" text-anchor="start">Fecha y hora real de entrega</text>
+<rect x="650" y="375" width="346" height="43" rx="7" fill="#FFFFFF" stroke="#D5DFD5"/>
+<g transform="translate(965 387) scale(0.75)"><path d="M8 3v4m8-4v4M3 10h18M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2Z" fill="none" stroke="#53655B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="662" y="401" font-size="14" font-weight="550" fill="#192921" text-anchor="start">02 dic 2026 · 10:00</text>
+<rect x="265" y="435" width="755" height="1" rx="0" fill="#DCE5DD" stroke="none"/>
+<text x="288" y="471" font-size="18" font-weight="800" fill="#192921" text-anchor="start">Verificación por equipo</text>
+<text x="288" y="495" font-size="14" font-weight="550" fill="#53655B" text-anchor="start">Registra el estado de cada equipo recibido.</text>
+<rect x="288" y="516" width="708" height="101" rx="8" fill="#FAFBF9" stroke="#DCE5DD"/>
+<image x="300" y="528" width="54" height="54" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBz/wAARCAA2ADYDASIAAhEBAxEB/8QAHQAAAQQDAQEAAAAAAAAAAAAAAAEHCAkDBQYCBP/EADoQAAECBAMEBQkIAwAAAAAAAAECAwAEBREGBxIIITFhE0FRkaEUFRYjMkJxcoEzYnOChKKywcLD0//EABoBAQEBAQADAAAAAAAAAAAAAAABAwQCBQb/xAAdEQACAgMAAwAAAAAAAAAAAAAAAQIRAwQxMlGx/9oADAMBAAIRAxEAPwCY44QsNJnznFOZN0ek1GXpLE+zOvrZcU84pIbISCPZG++/uhhFbclUX7GHaYn4l1X9iBzuSXWTWveC0QiXtuYgJ9XRKWkfhOH/AGRhVto4tcHq6XSx+mV/0hRm8+NdkiccITDZ5E5lTWaeBfPM+2y1UGZt2WeQ0nSkWsUm1z7qhDmcIGqaatAIILwQFjFbXdBNayWqLyU6nKbMszQ5C5Qf5xXOywVb4tkzNonpHl3iml6dSpmnvBA+8ElSfECKsJTolOaSlQINrCKcG9JxSkeZOTK1gER1fm1ikU9M3OIJLg9U1exXzJPBPPuj4m6tIUdOtLCX5kcErNwk8+r6RoqhO1CtzSpiZ6V1auG42A7B2QPSLHl2Zeo/SYGxPijyp7GFEWW0/YzzTaOAG9Cv8Il1Fd2yZVH8PZx05L9mpaqS70kvUoC6inUjd8yB3xYibjqiH0etFxxKLXBLQQXMEDcwTMy0w2rpgS2RZQtfd1xWFi7DPo9WqrIKkghTMy5pcTcqUjUbEgkAC1uqLQVNhwEEXENNmbkXRsdp8qbBkqugHo5tkbzyUPeHIwFRfkrK9UaGzpRLkr4BPAn6ARlaMxMXDaAFDgAkm/CHYxXljVcETvQ1SlKOo2bmJdpTjbvZpsCQeR3x9tAyqxliDT5twtPJZVwemwJZv99j4RTVUhv8NUmfE4JgqUjSON7aTbsh/cC5t4uw2+zKqm2Z2nXCRLzzhIQOTh3p7yOUbnDezFiNYSurV2RpyTxbkmi+sfmVYeBhyqPs5YNkLKqKZ6sO8SZ2YOgn5EaU+ELI5I6PAGa1DzB6diSLjNQlk6n5dQ1BIva4WNxF+2x5QR01Fw5SMOS/k9IpspIMdaJZlLYPxsN8EQ8DZiFO+CCBDyUJvwHdC2gggBbQQQQIEEEECWf/2Q==" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBz/wAARCAA2ADYDASIAAhEBAxEB/8QAHQAAAQQDAQEAAAAAAAAAAAAAAAEHCAkDBQYCBP/EADoQAAECBAMEBQkIAwAAAAAAAAECAwAEBREGBxIIITFhE0FRkaEUFRYjMkJxcoEzYnOChKKywcLD0//EABoBAQEBAQADAAAAAAAAAAAAAAABAwQCBQb/xAAdEQACAgMAAwAAAAAAAAAAAAAAAQIRAwQxMlGx/9oADAMBAAIRAxEAPwCY44QsNJnznFOZN0ek1GXpLE+zOvrZcU84pIbISCPZG++/uhhFbclUX7GHaYn4l1X9iBzuSXWTWveC0QiXtuYgJ9XRKWkfhOH/AGRhVto4tcHq6XSx+mV/0hRm8+NdkiccITDZ5E5lTWaeBfPM+2y1UGZt2WeQ0nSkWsUm1z7qhDmcIGqaatAIILwQFjFbXdBNayWqLyU6nKbMszQ5C5Qf5xXOywVb4tkzNonpHl3iml6dSpmnvBA+8ElSfECKsJTolOaSlQINrCKcG9JxSkeZOTK1gER1fm1ikU9M3OIJLg9U1exXzJPBPPuj4m6tIUdOtLCX5kcErNwk8+r6RoqhO1CtzSpiZ6V1auG42A7B2QPSLHl2Zeo/SYGxPijyp7GFEWW0/YzzTaOAG9Cv8Il1Fd2yZVH8PZx05L9mpaqS70kvUoC6inUjd8yB3xYibjqiH0etFxxKLXBLQQXMEDcwTMy0w2rpgS2RZQtfd1xWFi7DPo9WqrIKkghTMy5pcTcqUjUbEgkAC1uqLQVNhwEEXENNmbkXRsdp8qbBkqugHo5tkbzyUPeHIwFRfkrK9UaGzpRLkr4BPAn6ARlaMxMXDaAFDgAkm/CHYxXljVcETvQ1SlKOo2bmJdpTjbvZpsCQeR3x9tAyqxliDT5twtPJZVwemwJZv99j4RTVUhv8NUmfE4JgqUjSON7aTbsh/cC5t4uw2+zKqm2Z2nXCRLzzhIQOTh3p7yOUbnDezFiNYSurV2RpyTxbkmi+sfmVYeBhyqPs5YNkLKqKZ6sO8SZ2YOgn5EaU+ELI5I6PAGa1DzB6diSLjNQlk6n5dQ1BIva4WNxF+2x5QR01Fw5SMOS/k9IpspIMdaJZlLYPxsN8EQ8DZiFO+CCBDyUJvwHdC2gggBbQQQQIEEEECWf/2Q=="/>
+<text x="365" y="545" font-size="14" font-weight="800" fill="#192921" text-anchor="start">Lenovo ThinkPad E14</text>
+<text x="365" y="566" font-size="12" font-weight="750" fill="#53655B" text-anchor="start">PT-001</text>
+<text x="300" y="601" font-size="13" font-weight="620" fill="#53655B" text-anchor="start">Sin observaciones</text>
+<text x="624" y="537" font-size="14" font-weight="750" fill="#192921" text-anchor="start">Estado físico</text>
+<rect x="624" y="547" width="187" height="43" rx="7" fill="#FFFFFF" stroke="#D5DFD5"/>
+<g transform="translate(780 559) scale(0.75)"><path d="m6 9 6 6 6-6" fill="none" stroke="#53655B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="636" y="573" font-size="14" font-weight="550" fill="#192921" text-anchor="start">Óptimo</text>
+<rect x="828" y="558" width="15" height="15" rx="3" fill="#FFFFFF" stroke="#DCE5DD"/>
+<text x="850" y="571" font-size="13" font-weight="700" fill="#192921" text-anchor="start">Reporta falla</text>
+<rect x="288" y="627" width="708" height="101" rx="8" fill="#FAFBF9" stroke="#DCE5DD"/>
+<image x="300" y="639" width="54" height="54" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBz/wAARCAA2ADYDASIAAhEBAxEB/8QAHAABAAIDAQEBAAAAAAAAAAAAAAEGBQcIAwIJ/8QAKxAAAQQCAQMCBgIDAAAAAAAAAQACAwQFEQYHEiExURMUQXGBkQhhFSIy/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECA//EABkRAQEBAQEBAAAAAAAAAAAAAAABEQISUf/aAAwDAQACEQMRAD8A7IRERwEREEb2p2o0gRNSiIi6aUlrh9FqbrD1Fz/BbuJ/w0tdjLEUjntmiDw4gjQ9/wBK58M5fbzXE62XywrMlfE2SUxxlrW7aCfGyfqq3zzs2rEe/wC34Xyfib8EH7heVTPUck8sqy1p3t8ubG/yBvXkbXJWa/lnYtcqzWIx3Hc1GcNZsMkkoZCFzpGRktLnMlhcNaaXaB8e5RvI63MkzfVrT+VDrJjBc9oDR5J36LVXRPrViuqnGrmRrQ5Ns1GVtef534fc4lvcHDs0339APRZbl3Ln16M80cYLWODGx70Nn6konmNg1bMdyETRO2wkj9IsFwKaWxxWhNO7ullDnuOtb24oo5WTVf6scZr8jw7e+vZdar7MUlaMPkAI8t0SPB+49FWuKc/p8Sw1fGXMHyGNsDQwyOobB0APRpd7LdBaD6ja8X04H/8AUbT+EanVih47qtxG9O4MvfKzNHc75qEwHW/dwC4W5J0VztznXIsnhcvg8nTu5CxN21MtHFKWukcQ0teRo6dojyv0VyHGcTlIHwXaFaxDINOjljDmuH9grAy9J+HyRiMcdxjWAaDWVmNA/QRff1oz+MHEMhwPi/J25+KvQku32zRwixHIQwRgb/0J8e3urPn8qzP9uMxbviTWZfiPkHkQxgkbP9n6D8q+R9GOLVpJZKdI03St7XmrK+LvHse0jYWbwPT/AAnHIhFQpRxMH0aES9nCMOMLh4akexHG0BoJRWdkbY29rRoBEYehO1CIiUREQRpfWkREQUREV//Z" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBz/wAARCAA2ADYDASIAAhEBAxEB/8QAHAABAAIDAQEBAAAAAAAAAAAAAAEGBQcIAwIJ/8QAKxAAAQQCAQMCBgIDAAAAAAAAAQACAwQFEQYHEiExURMUQXGBkQhhFSIy/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECA//EABkRAQEBAQEBAAAAAAAAAAAAAAABEQISUf/aAAwDAQACEQMRAD8A7IRERwEREEb2p2o0gRNSiIi6aUlrh9FqbrD1Fz/BbuJ/w0tdjLEUjntmiDw4gjQ9/wBK58M5fbzXE62XywrMlfE2SUxxlrW7aCfGyfqq3zzs2rEe/wC34Xyfib8EH7heVTPUck8sqy1p3t8ubG/yBvXkbXJWa/lnYtcqzWIx3Hc1GcNZsMkkoZCFzpGRktLnMlhcNaaXaB8e5RvI63MkzfVrT+VDrJjBc9oDR5J36LVXRPrViuqnGrmRrQ5Ns1GVtef534fc4lvcHDs0339APRZbl3Ln16M80cYLWODGx70Nn6konmNg1bMdyETRO2wkj9IsFwKaWxxWhNO7ullDnuOtb24oo5WTVf6scZr8jw7e+vZdar7MUlaMPkAI8t0SPB+49FWuKc/p8Sw1fGXMHyGNsDQwyOobB0APRpd7LdBaD6ja8X04H/8AUbT+EanVih47qtxG9O4MvfKzNHc75qEwHW/dwC4W5J0VztznXIsnhcvg8nTu5CxN21MtHFKWukcQ0teRo6dojyv0VyHGcTlIHwXaFaxDINOjljDmuH9grAy9J+HyRiMcdxjWAaDWVmNA/QRff1oz+MHEMhwPi/J25+KvQku32zRwixHIQwRgb/0J8e3urPn8qzP9uMxbviTWZfiPkHkQxgkbP9n6D8q+R9GOLVpJZKdI03St7XmrK+LvHse0jYWbwPT/AAnHIhFQpRxMH0aES9nCMOMLh4akexHG0BoJRWdkbY29rRoBEYehO1CIiUREQRpfWkREQUREV//Z"/>
+<text x="365" y="656" font-size="14" font-weight="800" fill="#192921" text-anchor="start">Epson EB-X49</text>
+<text x="365" y="677" font-size="12" font-weight="750" fill="#53655B" text-anchor="start">PR-001</text>
+<text x="300" y="712" font-size="13" font-weight="620" fill="#53655B" text-anchor="start">La lámpara no enciende</text>
+<text x="624" y="648" font-size="14" font-weight="750" fill="#192921" text-anchor="start">Estado físico</text>
+<rect x="624" y="658" width="187" height="43" rx="7" fill="#FFFFFF" stroke="#D5DFD5"/>
+<g transform="translate(780 670) scale(0.75)"><path d="m6 9 6 6 6-6" fill="none" stroke="#53655B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="636" y="684" font-size="14" font-weight="550" fill="#192921" text-anchor="start">Dañado</text>
+<rect x="828" y="669" width="15" height="15" rx="3" fill="#24664A" stroke="#24664A"/>
+<g transform="translate(828 669) scale(0.625)"><path d="m5 12 4 4L19 6" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="850" y="682" font-size="13" font-weight="700" fill="#192921" text-anchor="start">Reporta falla</text>
+<rect x="265" y="740" width="755" height="1" rx="0" fill="#DCE5DD" stroke="none"/>
+<text x="288" y="772" font-size="14" font-weight="800" fill="#192921" text-anchor="start">Observaciones del registro</text>
+<rect x="288" y="785" width="708" height="43" rx="7" fill="#FFFFFF" stroke="#D5DFD5"/>
+<text x="300" y="811" font-size="14" font-weight="550" fill="#192921" text-anchor="start">Proyector sin imagen durante la revisión de entrega.</text>
+<rect x="795" y="843" width="201" height="38" rx="8" fill="#24664A" stroke="#24664A"/>
+<text x="895.5" y="867.0" font-size="14" font-weight="750" fill="#FFFFFF" text-anchor="middle">Registrar devolución</text>
+<rect x="1040" y="220" width="352" height="297" rx="11" fill="#FFFFFF" stroke="#DCE5DD"/>
+<g transform="translate(1060 243) scale(0.875)"><path d="M14.4 6.4 18 2.8a6 6 0 0 1-7.5 8.8l-6.2 7.5a2 2 0 0 1-2.9-2.8L9 10a6 6 0 0 1 8.8-7.5" fill="none" stroke="#24664A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1093" y="260" font-size="17" font-weight="800" fill="#192921" text-anchor="start">Estado tras el registro</text>
+<text x="1060" y="300" font-size="13" font-weight="800" fill="#192921" text-anchor="start">PT-001 · Lenovo ThinkPad E14</text>
+<rect x="1060" y="313" width="94" height="26" rx="5" fill="#E6F3E7" stroke="none"/>
+<circle cx="1070" cy="326" r="2.9" fill="#246144"/>
+<text x="1078" y="330.5" font-size="13" font-weight="750" fill="#246144" text-anchor="start">Disponible</text>
+<rect x="1060" y="356" width="310" height="1" rx="0" fill="#DCE5DD" stroke="none"/>
+<text x="1060" y="384" font-size="13" font-weight="800" fill="#192921" text-anchor="start">PR-001 · Epson EB-X49</text>
+<rect x="1060" y="397" width="142" height="26" rx="5" fill="#FFF0D9" stroke="none"/>
+<circle cx="1070" cy="410" r="2.9" fill="#855014"/>
+<text x="1078" y="414.5" font-size="13" font-weight="750" fill="#855014" text-anchor="start">En mantenimiento</text>
+<text x="1060" y="453" font-size="13" font-weight="600" fill="#53655B" text-anchor="start">La falla reportada impide prestar el</text>
+<text x="1060" y="475" font-size="13" font-weight="600" fill="#53655B" text-anchor="start">proyector hasta que sea revisado.</text>
+<rect x="1040" y="537" width="352" height="228" rx="11" fill="#FFFFFF" stroke="#DCE5DD"/>
+<text x="1060" y="576" font-size="16" font-weight="800" fill="#192921" text-anchor="start">Opciones de estado físico</text>
+<text x="1060" y="610" font-size="13" font-weight="800" fill="#192921" text-anchor="start">Óptimo</text>
+<text x="1060" y="628" font-size="12" font-weight="600" fill="#53655B" text-anchor="start">Sin daños ni fallas.</text>
+<text x="1060" y="659" font-size="13" font-weight="800" fill="#192921" text-anchor="start">Con novedad leve</text>
+<text x="1060" y="677" font-size="12" font-weight="600" fill="#53655B" text-anchor="start">Desgaste visible. Registra la observación.</text>
+<text x="1060" y="708" font-size="13" font-weight="800" fill="#192921" text-anchor="start">Dañado</text>
+<text x="1060" y="726" font-size="12" font-weight="600" fill="#53655B" text-anchor="start">Marca “Reporta falla”.</text>
+</svg>
