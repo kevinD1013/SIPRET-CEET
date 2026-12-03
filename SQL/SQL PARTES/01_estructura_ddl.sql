@@ -1,10 +1,3 @@
--- Empieza aquí: crea las siete tablas, sus llaves y las reglas de cada dato.
--- SIPRET-CEET | SQL básico | ADSO IV trimestre
--- Usar una base nueva. Probado con MySQL 8.4.13.
--- Si ya existe bd_prestamo_equipos, no ejecutar encima del proyecto anterior.
--- Esta versión académica utiliza operaciones manuales y no procedimientos.
--- Esta base es de práctica; el prototipo no está conectado a ella.
-
 -- 1. CREAR BASE DE DATOS Y TABLAS
 CREATE DATABASE bd_prestamo_equipos CHARACTER SET utf8mb4;
 USE bd_prestamo_equipos;
